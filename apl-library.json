@@ -1,0 +1,20 @@
+{
+  "name": "prometheus_async",
+  "package": "prometheus-async",
+  "version": "1.0.0",
+  "title": "مكتبة prometheus_async — مكتبة prometheus_async للغة APL للغة APL",
+  "description": "مكتبة prometheus_async للغة APL. كلمات عربية للغة APL تلف حزمة prometheus_async.",
+  "entry": "prometheus_async_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prometheus-async"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prometheus_async"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prometheus_async"
+}
